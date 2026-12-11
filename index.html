@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Justice Walcott | Software Engineer + AI</title>
-<meta name="description" content="Justice Walcott, computer science student at FAU building practical AI tools: RAG, fine-tuning, and safe LLM apps.">
+<meta name="description" content="Justice Walcott, computer science graduate of FAU building practical AI tools: agents, RAG, fine-tuning, and safe LLM apps.">
 <style>
   :root {
     --bg: #0f0d0c; --card: rgba(24, 21, 19, .74); --line: rgba(255, 238, 214, .12);
@@ -155,7 +155,7 @@
     <section class="hero" id="home">
       <span class="eyebrow">Open to entry-level roles | Hollywood, FL</span>
       <h1>I build AI that works in <em>the real world.</em></h1>
-      <p class="lead"><span class="name">Justice Walcott.</span> Software engineer with an AI focus: retrieval chatbots, fine-tuned models, and LLM apps with real safeguards. Computer science at FAU, graduating December 2026.</p>
+      <p class="lead"><span class="name">Justice Walcott.</span> Software engineer with an AI focus: retrieval chatbots, fine-tuned models, and LLM apps with real safeguards. Computer science graduate of FAU, December 2026.</p>
       <div class="row">
         <a class="btn p" href="#projects">See my work</a>
         <a class="btn" href="#contact">Get in touch</a>
@@ -168,12 +168,12 @@
       <h2 class="t">Operations mindset, engineer's toolkit.</h2>
       <div class="bento">
         <div class="card b-about">
-          <p>I am finishing my B.A. in Computer Science at Florida Atlantic University (minors in Cybersecurity and Artificial Intelligence) and starting an M.S. in AI in January 2027.</p>
+          <p>I earned my B.A. in Computer Science at Florida Atlantic University in December 2026 (minors in Cybersecurity and Artificial Intelligence) and am starting an M.S. in AI in January 2027.</p>
           <p>Since October 2022 I have worked at Amazon in dispatch, where I learned to keep a fast process moving, stay calm when things break, and teach others as a Learning Ambassador. This past summer I also completed CodePath's software engineering training with Honors.</p>
           <p>Now I apply that same reliability to software: tools that people can trust, with limits and checks built in.</p>
         </div>
         <div class="card b-stat">
-          <div class="stat"><strong>7</strong><span>projects built</span></div>
+          <div class="stat"><strong>8</strong><span>projects built</span></div>
           <div class="stat"><strong>Oct '22</strong><span>started at Amazon</span></div>
           <div class="stat"><strong>Dec '26</strong><span>B.A. in CS, FAU</span></div>
         </div>
@@ -206,6 +206,16 @@
       <p class="kicker">Selected work</p>
       <h2 class="t">Projects</h2>
       <div class="bento">
+
+        <article class="card b-proj">
+          <h3>Sentry Analyst: Multi-Agent Security Assistant</h3>
+          <p>A security assistant you talk to in plain language. A router agent sends each question to the right specialist, which calls five custom MCP servers: threat intelligence, MITRE ATT&amp;CK mapping, auth-log triage, credential defense, and phishing email analysis.</p>
+          <div class="tags"><span>Python</span><span>fast-agent</span><span>MCP</span><span>FastAPI</span><span>ChromaDB</span><span>Gemini</span><span>asyncio</span></div>
+          <p class="res">Queries VirusTotal, AbuseIPDB, and Shodan in parallel for one consolidated verdict, maps incidents to ATT&amp;CK techniques with a local vector database, and flags brute-force logins that chain straight into those tools. It checks passwords with the HaveIBeenPwned k-anonymity API, then rotates an API key in a local mock vault and proves it worked with real HTTP checks (old key returns 401, new key returns 200). It also scores .eml files on SPF/DKIM/DMARC, Reply-To mismatches, and sender domain age. Built in six verified stages, with no hard-coded secrets.</p>
+          <div class="links">
+            <a href="https://github.com/Jwalcott02/gensec-Walcott-Z23692334/tree/main/final" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
 
         <article class="card b-proj">
           <h3>FAU CS Unofficial Guide</h3>
@@ -316,7 +326,7 @@
           </li>
           <li>
             <h3>B.A. in Computer Science</h3>
-            <small>Florida Atlantic University | January 2024 to December 2026 (expected)</small>
+            <small>Florida Atlantic University | January 2024 to December 2026</small>
             <p>Minors in Cybersecurity and Artificial Intelligence. Coursework: Data Structures and Algorithms, Software Engineering, Machine Learning and AI, Database Systems, Security Engineering with GenAI, Applied Cryptography.</p>
           </li>
           <li>
@@ -349,27 +359,27 @@
           <div class="pills"><span>Scikit-Learn</span><span>Pandas</span><span>NumPy</span><span>Google Cloud Platform</span><span>AWS</span><span>Linux</span><span>Cryptography (AES, RSA)</span></div>
         </div>
         <div class="tier">
-          <h4>Learning<small>Not claiming mastery yet</small></h4>
-          <div class="pills"><span>Copilot Studio</span><span>Power Automate</span><span>LangGraph</span></div>
+          <h4>Security<small>Used in projects</small></h4>
+          <div class="pills"><span>MITRE ATT&amp;CK mapping</span><span>Threat intelligence APIs</span><span>Log analysis</span><span>Phishing header analysis</span><span>Prompt-injection testing</span><span>Packet analysis (Scapy)</span></div>
         </div>
       </div>
     </section>
 
-    <section class="sec" id="learning">
-      <p class="kicker">Right now</p>
-      <h2 class="t">Currently learning</h2>
+    <section class="sec" id="security">
+      <p class="kicker">Focus</p>
+      <h2 class="t">Security</h2>
       <div class="three">
         <div class="card">
-          <h3>Copilot Studio and Power Automate</h3>
-          <p>Building agents and approval flows with low-code tools, the way real teams ship AI inside a business.</p>
+          <h3>Threat detection and intelligence</h3>
+          <p>Sentry Analyst combines IOC lookups, MITRE ATT&amp;CK mapping, and brute-force log triage, and the Network Traffic Analyzer flags port scans, SYN floods, and DNS tunneling from live packets.</p>
         </div>
         <div class="card">
-          <h3>Human-in-the-loop agents</h3>
-          <p>Designing agent workflows that pause for a person to review before anything important happens, using LangGraph patterns.</p>
+          <h3>Securing AI systems</h3>
+          <p>I red-team my own agents with prompt injection, add rate limits, audit logs, and human review, and measure results honestly before claiming anything works.</p>
         </div>
         <div class="card">
-          <h3>Evaluation</h3>
-          <p>Getting better at testing AI tools honestly, so I can say what they can and cannot do before anyone relies on them.</p>
+          <h3>Credentials and email defense</h3>
+          <p>Breached-password checks with k-anonymity, verified API key rotation, and SPF, DKIM, and DMARC phishing analysis, backed by my Cybersecurity minor and applied cryptography coursework.</p>
         </div>
       </div>
     </section>
@@ -385,7 +395,7 @@
         </details>
         <details>
           <summary>Are you available for full-time roles?</summary>
-          <p>Yes. I graduate in December 2026 and I am looking for entry-level software engineering and applied AI roles. I am based in South Florida.</p>
+          <p>Yes. I graduated in December 2026 and I am looking for entry-level software engineering and applied AI roles. I am based in South Florida.</p>
         </details>
         <details>
           <summary>Do you have production experience?</summary>
@@ -506,7 +516,7 @@
   (function () {
     var links = document.querySelectorAll(".dock a"), map = {};
     links.forEach(function (a) { map[a.getAttribute("href").slice(1)] = a; });
-    var ids = { approach: "about", experience: "about", education: "about", learning: "skills" };
+    var ids = { approach: "about", experience: "about", education: "about", security: "skills" };
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
         if (!e.isIntersecting) return;
@@ -515,10 +525,12 @@
         if (map[id]) map[id].classList.add("on");
       });
     }, { rootMargin: "-40% 0px -55% 0px" });
-    ["home", "about", "approach", "projects", "github", "experience", "education", "skills", "learning", "faq", "contact"].forEach(function (id) {
+    ["home", "about", "approach", "projects", "github", "experience", "education", "skills", "security", "faq", "contact"].forEach(function (id) {
       var s = document.getElementById(id); if (s) io.observe(s);
     });
   })();
 </script>
 </body>
 </html>
+  
+     
